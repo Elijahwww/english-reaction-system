@@ -1,2 +1,18 @@
-# english-reaction-system
-Voice-first English practice. Short conversations, weekly practice cards and portable instructions for AI partners.
+# English Reaction System
+
+一套以语音为主的英语练习。用三分钟完成一次有实际目的的对话，一周后换情境再试。无需注册新服务或运行程序。
+
+**直接开始**　打开 ChatGPT 语音，说「陪我用简单英语聊三分钟。你刚听到一段有趣的访谈，想和我分享。一次说一两句，先让我自己回应，听到我说复盘才讲一个改进点。」
+
+## 入口
+
+| 你想做的事 | 使用什么 |
+| --- | --- |
+| 开始一轮英语交流 | [当前练习](handoff.md) |
+| 调整语速、等待与反馈 | [语音规则](VOICE.md) |
+| 选基础词汇、语法与短听力 | [第一周](WEEK-01.md) |
+| 让不同助手接手 | [协作约定](AGENTS.md) |
+| 把结果带回自己的学习空间 | [回传格式](RETURN.md) |
+| 给其他助手一条可复制的指令 | [角色入口](PROMPTS.md) |
+
+这里只发布通用练习、协作约定和可迁移的阶段目标。个人通信和学习证据留在各自的私人对话。当前练习以主分支 handoff.md 为准。仓库是公开的，文件和提交历史可被他人读取。请勿上传录音、回信、账号信息或私人档案，Issue 与 PR 也不用于交作业。
