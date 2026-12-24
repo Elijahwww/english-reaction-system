@@ -1,0 +1,10 @@
+# Keep the public folder limited to the practice files.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/handoff.md
+!/VOICE.md
+!/WEEK-01.md
+!/RETURN.md
+!/PROMPTS.md
